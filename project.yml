@@ -1,0 +1,15 @@
+name: TechTokResale
+options:
+  bundleIdPrefix: com.techtok
+targets:
+  TechTokResale:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources: [TechTokResale]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.techtok.resale
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        CODE_SIGNING_ALLOWED: NO
